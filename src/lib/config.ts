@@ -4,8 +4,8 @@
    ============================================================ */
 
 export const SITE = {
-  brand: "Оттиск",
-  brandFull: "Оттиск — копицентр",
+  brand: "Смайл",
+  brandFull: "Смайл — копицентр",
   tagline: "Копицентр полного цикла",
   description:
     "Печать, копирование, сканирование и переплёт. Онлайн-калькулятор, заказ с загрузкой файла, готовность в день обращения.",
@@ -14,8 +14,8 @@ export const SITE = {
   addressHint: "1 этаж, вход со двора",
   phone: "+375 (33) 000-00-00",
   phoneHref: "+375330000000",
-  email: "zakaz@ottisk.by",
-  telegram: "https://t.me/ottisk",
+  email: "zakaz@smile.by",
+  telegram: "https://t.me/smilecopy",
   hours: [
     { days: "Пн–Пт", time: "09:00 — 19:00" },
     { days: "Суббота", time: "10:00 — 16:00" },

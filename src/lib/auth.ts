@@ -3,9 +3,9 @@
 import { cookies } from "next/headers";
 import { createHmac } from "crypto";
 
-const PASSWORD = process.env.DASHBOARD_PASSWORD || "ottisk-demo";
-const SECRET = process.env.DASHBOARD_SECRET || "ottisk-secret-change-me";
-export const COOKIE = "ottisk_session";
+const PASSWORD = process.env.DASHBOARD_PASSWORD || "smile-demo";
+const SECRET = process.env.DASHBOARD_SECRET || "smile-secret-change-me";
+export const COOKIE = "smile_session";
 
 export function sign(value: string): string {
   const mac = createHmac("sha256", SECRET).update(value).digest("hex").slice(0, 32);

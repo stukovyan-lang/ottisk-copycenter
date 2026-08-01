@@ -1,7 +1,7 @@
 import { SITE } from "@/lib/config";
 
 /* Плейсхолдер-логотип. Заказчик заменяет на свой (ТЗ: логотип есть).
-   Знак — стилизованный оттиск/лист с загнутым углом на жёлтом квадрате. */
+   Знак — смайлик на жёлтом квадрате (по названию «Смайл»). */
 export function Logo({
   className = "",
   showText = true,
@@ -11,17 +11,14 @@ export function Logo({
 }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <span className="grid h-9 w-9 place-items-center rounded-[9px] bg-yellow shadow-[0_2px_0_0_var(--color-yellow-deep)]">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden>
+      <span className="grid h-9 w-9 place-items-center rounded-[10px] bg-yellow shadow-[0_2px_0_0_var(--color-yellow-deep)]">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden>
+          <circle cx="8.5" cy="10" r="1.35" fill="var(--color-ink)" />
+          <circle cx="15.5" cy="10" r="1.35" fill="var(--color-ink)" />
           <path
-            d="M6 3h8l4 4v14a0 0 0 0 1 0 0H6a0 0 0 0 1 0 0V3Z"
-            fill="var(--color-ink)"
-          />
-          <path d="M14 3v4h4" fill="var(--color-yellow-deep)" />
-          <path
-            d="M8.5 12.5h7M8.5 15.5h7M8.5 9.5h3"
-            stroke="var(--color-yellow)"
-            strokeWidth="1.4"
+            d="M7 14.5c1.2 1.9 3 2.8 5 2.8s3.8-.9 5-2.8"
+            stroke="var(--color-ink)"
+            strokeWidth="1.9"
             strokeLinecap="round"
           />
         </svg>

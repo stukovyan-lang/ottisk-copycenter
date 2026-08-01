@@ -20,7 +20,7 @@ function makeId(): string {
   const now = new Date();
   const d = `${String(now.getDate()).padStart(2, "0")}${String(now.getMonth() + 1).padStart(2, "0")}`;
   const rnd = Math.floor(1000 + Math.random() * 9000);
-  return `OT-${d}-${rnd}`;
+  return `SM-${d}-${rnd}`;
 }
 
 export async function POST(req: Request) {

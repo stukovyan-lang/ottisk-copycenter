@@ -70,7 +70,7 @@ export function DashboardLogin() {
         </form>
 
         <p className="mt-6 text-center text-xs text-ink-3">
-          Демо-пароль: <code className="rounded bg-paper-3 px-1.5 py-0.5">ottisk-demo</code>
+          Демо-пароль: <code className="rounded bg-paper-3 px-1.5 py-0.5">smile-demo</code>
           <br />
           В продакшене задаётся через переменную окружения DASHBOARD_PASSWORD.
         </p>
